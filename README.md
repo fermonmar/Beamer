@@ -7,7 +7,7 @@ El bloque está formado por 2 temas. Para cada uno de ellos, se creó una presen
 - Módulo 5: Animaciones y transiciones en presentaciones
 
 ## Estructura
-
+```text
 Beamer/
 │
 ├── MATERIALES/
