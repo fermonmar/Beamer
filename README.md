@@ -1,0 +1,7 @@
+# Herramientas docentes en LaTeX: Documentos Profesionales, Presentaciones y Exámenes
+
+Impartido para personal docente universitario a través del Grupo 9 de Universidades (G-9), el cual contribuye al desarrollo del área 2.2 (Creación y modificación de recursos digitales) del Marco Europeo DigCompEdu, este curso de formación incluye, como parte del temario, un bloque destinado a la creación de presentaciones docentes en LaTeX mediante Beamer.
+
+El bloque está formado por 2 temas. Para cada uno de ellos, se creó una presentación de teoría y unos ejemplos, de los cuales se tiene el archivo fuente de LaTeX y la presentación resultante
+- Módulo 4: Introducción a presentaciones con Beamer
+- Módulo 5: Animaciones y transiciones en presentaciones
